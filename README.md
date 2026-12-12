@@ -1,6 +1,6 @@
 ### Hi there 👋, my name is Ali Tamrawe
-#### I amAspiring Scrum Master & Computer Systems Engineer, looking for new adventure and a new challenge to solve  
-![I am Junior developer, looking for new adventure and a new challenge to solve  ](/assets/imgs/header.jpgheader.png)
+#### I am Aspiring Scrum Master & Computer Systems Engineer, looking for new adventure and a new challenge to solve  
+![I am Aspiring Scrum Master & Computer Systems Engineer, looking for new adventure and a new challenge to solve  ](/assets/imgs/header.jpgheader.png)
 
 I made a lot of project and practice to get the ultimate benefit , i looking for the best experience that will open to me the hidden gate to be expert.  
 
